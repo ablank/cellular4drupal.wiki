@@ -6,10 +6,11 @@ As a user navigates through a page, DOM classes are updated on the page &lt;body
 ```
 // Show a "back to top" button when user reaches bottom of page:
 $(window).on('scroll', function(){
+var thebtn = '.backtotop';
 // Add 'active' to button when user reaches bottom of page.
-$('.page-bottom').find('.backtotop').activate();
+$('.page-bottom').find(thebtn).activate();
 // Remove 'active' class from button when user reaches middle of page.
-$('.page-middle').find('.backtotop').deactivate();
+$('.page-middle').find(thebtn).deactivate();
 });
 ```
 
